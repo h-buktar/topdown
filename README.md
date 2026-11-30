@@ -18,3 +18,8 @@ and be joyous!
 
 Spacebar => Attack
 Left/Right/Up/Down Arrow Keys => Player Movement
+
+
+# The yt tutorial I have used for reference 
+https://youtube.com/playlist?list=PLjcN1EyupaQkpgVN3CEeaetxxCrxo4F7v&si=GM-JXq-L3CVLRnDY
+but... to be transparent 🤧i have just  started with godot .. so tried this Playlist..  but the exception is i have  created 4 different level .. 🤯 actually massive levels .. which are way to different and also there are many enemies .. i have created a whole different island in level 3 ig .. also i have created.. a ui template and other stuff. and tbh after watching some part of video i started doing it by myself and also .. The tutorial is of 8hrs .  but if u count more 2 to 4 hrs etc..  that is would take time.. but i did crazy 50 hrs .. in this project.. to stand out different hope u understand😭 
